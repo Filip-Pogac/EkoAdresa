@@ -1,4 +1,5 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import { Analytics } from '@vercel/analytics/react';
 import { BrowserRouter, Link, NavLink, Route, Routes } from 'react-router';
 import { HowWeScoreButton } from './components/common/HowWeScoreModal';
 import { hr } from './i18n/hr';
@@ -61,6 +62,7 @@ export function App() {
             <Route path="/izvori" element={<Sources />} />
           </Routes>
         </div>
+        <Analytics />
       </BrowserRouter>
     </QueryClientProvider>
   );
